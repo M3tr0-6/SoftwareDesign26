@@ -1,0 +1,1 @@
+//ushtrimi 1: Ndertoni nje program i cili i kerkon perdoruesit te plotesoj nje array me integers dhe me pas programi duhet teprintoj elementet 
