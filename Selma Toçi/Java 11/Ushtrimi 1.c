@@ -1,12 +1,22 @@
 #include <stdio.h>
 
 int main(){
-    int size[c];
+    int c;
+    printf("jepni numra ne varg");
+    scanf("%d",&c);
+
+    int lista1[c];
     int i;
+
     printf("numrat: ");
     for(i=0;i<c;i++){
-        printf("numrat jane :%d\n",i);
-        scanf("%d",&size[i]);
+        printf("vendosni numrin ne pozicioonin %d: ",i);
+        scanf("%d\n",&lista1[i]);
     }
-return 0;
+
+    for(i=0;i<c;i++){
+        printf("numri eshte:%d\n,",i);
+    }
+
+    return 0;
 }
