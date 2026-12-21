@@ -1,14 +1,20 @@
 #include <stdio.h>
 
 int main(){
-    int size[a];
+    int a;
+    printf("jepni numra:");
+    scanf("%d",&a)
+     int size[a];
+ 
     int i,shuma=0;
     
-    printf("shfaq disa numra:");
     for(i=0;i<a;i++){
-        shuma+=size[a]
+        printf("vendosni numrin ne pozicioonin %d: ",i);
+        scanf("%d",&size[i]);
+        shuma+=size[a];
+    }
         printf("shuma e ketyre numrave eshte %d",i);
-        scanf("%d",&size[a]);
+    
     }
 return 0;
 }

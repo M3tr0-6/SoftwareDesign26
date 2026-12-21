@@ -15,7 +15,7 @@ int main(){
     }
 
     for(i=0;i<c;i++){
-        printf("numri eshte:%d\n,",i);
+        printf("numri eshte:%d\n,",lista1[i]);
     }
 
     return 0;
