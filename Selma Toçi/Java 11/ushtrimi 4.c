@@ -4,12 +4,13 @@ int main(){
     int d;
     printf("jepni numra ne varg:");
     scanf("%d",&d);
-    int nr[d];
+    int min;
     int i;
+    int array[d];
   
     for(i=0;i<d;i++){
             printf("vendosni numrin ne pozicioonin %d: ",i);
-            scanf("%d",nr[i]);
+            scanf("%d",array[i]);
     
     
     
