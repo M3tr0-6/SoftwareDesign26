@@ -6,9 +6,9 @@ int main(){
     int vlera = 20;
     for(i=0;i,<2;i++){
         for(j=0;j<3;j++){
-            if(matrica[i][j]);
-            printf("jepni elementet ne pozicionin[%d][%d]:",i,j);
-            scanf("%d",&matrica[i][j]);
+            if(matrica[i][j]>vlera);
+            printf("vlera ne pozicionin[%d][%d]:",i,j);
+            
 
         }
     }
